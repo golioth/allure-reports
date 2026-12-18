@@ -1,0 +1,672 @@
+
+==== Test test_fw_update started at 2026-12-18 00:53:02.936905 ====
+*** Booting MCUboot 96576b341ee1 ***
+*** Using Zephyr OS build 3568e1b6d5cd ***
+I: Starting bootloader
+I: Image index: 0, Swap type: none
+I: Image index: 0, Swap type: none
+I: Primary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+I: Secondary image: magic=unset, swap_type=0x1, copy_done=0x3, image_ok=0x3
+I: Boot source: none
+I: Image index: 0, Swap type: none
+I: Image index: 0, Swap type: none
+I: Image index: 0, Swap type: none
+I: Image index: 0, Swap type: none
+I: Bootloader chainload address offset: 0x20000
+I: Image version: v1.2.3
+I: Jumping to the first image slot
+[m
+[1;32muart:~$ [m
+[1;32muart:~$ [m
+[1;32muart:~$ [m
+[1;32muart:~$ [m
+[1;32muart:~$ [m
+[1;32muart:~$ [m
+[1;32muart:~$ [m[8D[JSTA MAC Address: [1;32muart:~$ [m[8D[JC0:95:DA:01:B9:ED [1;32muart:~$ [m[8D[J
+[1;32muart:~$ [m[8D[Jboard_type: 2, board_type mapping: 
+[1;32muart:~$ [m[8D[J0----QFN
+[1;32muart:~$ [m[8D[J1----CSP
+[1;32muart:~$ [m[8D[J2----BGA
+[1;32muart:~$ [m[8D[J[00:03:06.527,020] [0m<inf> fs_nvs: 8 Sectors of 4096 bytes[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,033] [0m<inf> fs_nvs: alloc wra: 0, fe8[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,036] [0m<inf> fs_nvs: data wra: 0, 0[0m
+[1;32muart:~$ [m[8D[J*** Booting Zephyr OS build 3568e1b6d5cd ***
+[1;32muart:~$ [m[8D[J*** Golioth Firmware SDK 8180d828fdfb ***
+[1;32muart:~$ [m[8D[J[00:03:06.527,450] [0m<inf> golioth_settings_autoload: Initializing settings subsystem[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,458] [0m<inf> golioth_settings_autoload: Loading settings[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,594] [0m<dbg> fw_update_sample: main: Start FW Update sample[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,612] [0m<inf> golioth_samples: Bringing up network interface[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,622] [0m<inf> golioth_samples: Waiting for link to be up[0m
+[1;32muart:~$ [m[8D[J[00:03:06.527,911] [0m<inf> golioth_wifi: Connecting to stored WiFi network[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [msettings set golioth/psk-id generated-pLxuLHcWcaHIFTwT@firmware_ci
+Setting golioth/psk-id to generated-pLxuLHcWcaHIFTwT@firmware_ci
+Setting golioth/psk-id saved as generated-pLxuLHcWcaHIFTwT@firmware_ci
+[1;32muart:~$ [m
+[1;32muart:~$ [msettings set golioth/psk generated-pLxuLHcWcaHIFTwT
+Setting golioth/psk to generated-pLxuLHcWcaHIFTwT
+Setting golioth/psk saved as generated-pLxuLHcWcaHIFTwT
+[1;32muart:~$ [m
+[1;32muart:~$ [mwifi cred add -k 1 -s "***MNIESTROJ_HP_WIFI_SSID***" -p "***MNIESTROJ_HP_WIFI_PSK***"
+[1;32muart:~$ [m
+[1;32muart:~$ [mwifi cred auto_connect
+[1;32muart:~$ [m
+[1;32muart:~$ [m[8D[J[00:03:08.301,379] [0m<inf> net_wifi_mgmt: Connection requested[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[Jboard_type: 2, board_type mapping: 
+[1;32muart:~$ [m[8D[J0----QFN
+[1;32muart:~$ [m[8D[J1----CSP
+[1;32muart:~$ [m[8D[J2----BGA
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[Jboard_type: 2, board_type mapping: 
+[1;32muart:~$ [m[8D[J0----QFN
+[1;32muart:~$ [m[8D[J1----CSP
+[1;32muart:~$ [m[8D[J2----BGA
+[1;32muart:~$ [m[8D[J[00:03:27.513,587] [0m<inf> golioth_samples: Starting DHCP to obtain IP address[0m
+[1;32muart:~$ [m[8D[J[00:03:27.513,657] [0m<inf> golioth_samples: Waiting to obtain IP address[0m
+[1;32muart:~$ [m[8D[J[00:03:27.528,032] [0m<inf> net_dhcpv4: Received: 192.168.147.192[0m
+[1;32muart:~$ [m[8D[J[00:03:27.528,391] [0m<inf> golioth_mbox: Mbox created, bufsize: 1232, num_items: 10, item_size: 112[0m
+[1;32muart:~$ [m[8D[JConnected
+[1;32muart:~$ [m[8D[J[00:03:28.067,383] [0m<inf> golioth_coap_client_zephyr: Golioth CoAP client connected[0m
+[1;32muart:~$ [m[8D[J[00:03:28.067,663] [0m<inf> fw_update: Current firmware version: frdm_rw612_wifi - 1.2.3[0m
+[1;32muart:~$ [m[8D[J[00:03:28.068,002] [0m<inf> fw_update: State = Idle[0m
+[1;32muart:~$ [m[8D[J[00:03:28.068,176] [0m<inf> fw_update: Waiting to receive OTA manifest[0m
+[1;32muart:~$ [m[8D[J[00:03:28.068,207] [0m<inf> fw_update: State = Idle[0m
+[1;32muart:~$ [m[8D[J[00:03:28.068,357] [0m<inf> fw_update_sample: Golioth client connected[0m
+[1;32muart:~$ [m[8D[J[00:03:28.068,378] [0m<inf> golioth_coap_client_zephyr: Entering CoAP I/O loop[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:28.217,335] [0m<inf> fw_update: Received OTA manifest[0m
+[1;32muart:~$ [m[8D[J[00:03:28.217,445] [0m<inf> fw_update: Manifest does not contain target component: frdm_rw612_wifi[0m
+[1;32muart:~$ [m[8D[J[00:03:28.217,466] [0m<inf> fw_update: Manifest does not contain different firmware version. Nothing to do.[0m
+[1;32muart:~$ [m[8D[J[00:03:28.217,470] [0m<inf> fw_update: State = Idle[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:30.457,016] [0m<inf> fw_update: Received OTA manifest[0m
+[1;32muart:~$ [m[8D[J[00:03:30.457,140] [0m<inf> fw_update: Current version = 1.2.3, Target version = 255.8.9[0m
+[1;32muart:~$ [m[8D[J[00:03:30.457,244] [0m<inf> mcuboot_util: Image index: 0, Swap type: none[0m
+[1;32muart:~$ [m[8D[J[00:03:30.457,373] [0m<dbg> mcuboot_dfu: boot_get_image_start_offset: Start offset for area 2: 0x1000[0m
+[1;32muart:~$ [m[8D[J[00:03:30.805,473] [0m<inf> fw_update: State = Downloading[0m
+[1;32muart:~$ [m[8D[J[00:03:31.478,854] [0m<inf> fw_update: Received block 0/897[0m
+[1;32muart:~$ [m[8D[J[00:03:31.478,954] [0m<inf> mcuboot_util: Image index: 0, Swap type: none[0m
+[1;32muart:~$ [m[8D[J[00:03:31.479,032] [0m<inf> fw_update: swap type: none[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:32.618,576] [0m<inf> fw_update: Received block 1/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:33.635,551] [0m<inf> fw_update: Received block 2/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:34.654,132] [0m<inf> fw_update: Received block 3/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:35.672,609] [0m<inf> fw_update: Received block 4/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:36.690,927] [0m<inf> fw_update: Received block 5/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:37.708,667] [0m<inf> fw_update: Received block 6/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:38.729,792] [0m<inf> fw_update: Received block 7/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:39.750,868] [0m<inf> fw_update: Received block 8/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:40.772,210] [0m<inf> fw_update: Received block 9/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:41.793,219] [0m<inf> fw_update: Received block 10/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:42.814,413] [0m<inf> fw_update: Received block 11/897[0m
+[1;32muart:~$ [m[8D[J[00:03:43.773,401] [0m<inf> fw_update: Received block 12/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:45.001,324] [0m<inf> fw_update: Received block 13/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:46.017,549] [0m<inf> fw_update: Received block 14/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:47.035,395] [0m<inf> fw_update: Received block 15/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:48.052,967] [0m<inf> fw_update: Received block 16/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:49.071,042] [0m<inf> fw_update: Received block 17/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:50.088,842] [0m<inf> fw_update: Received block 18/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:51.110,109] [0m<inf> fw_update: Received block 19/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:52.130,996] [0m<inf> fw_update: Received block 20/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:53.152,344] [0m<inf> fw_update: Received block 21/897[0m
+[1;32muart:~$ [m[8D[J[00:03:54.115,782] [0m<inf> fw_update: Received block 22/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:55.138,735] [0m<inf> fw_update: Received block 23/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:56.154,983] [0m<inf> fw_update: Received block 24/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:57.172,958] [0m<inf> fw_update: Received block 25/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:58.190,519] [0m<inf> fw_update: Received block 26/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:03:59.208,387] [0m<inf> fw_update: Received block 27/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:00.225,818] [0m<inf> fw_update: Received block 28/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:01.247,547] [0m<inf> fw_update: Received block 29/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:02.268,647] [0m<inf> fw_update: Received block 30/897[0m
+[1;32muart:~$ [m[8D[J[00:04:03.229,440] [0m<inf> fw_update: Received block 31/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:04.252,387] [0m<inf> fw_update: Received block 32/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:05.268,957] [0m<inf> fw_update: Received block 33/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:06.287,246] [0m<inf> fw_update: Received block 34/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:07.305,112] [0m<inf> fw_update: Received block 35/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:08.324,787] [0m<inf> fw_update: Received block 36/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:09.346,192] [0m<inf> fw_update: Received block 37/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:10.367,250] [0m<inf> fw_update: Received block 38/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:11.388,449] [0m<inf> fw_update: Received block 39/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:12.409,390] [0m<inf> fw_update: Received block 40/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:13.430,773] [0m<inf> fw_update: Received block 41/897[0m
+[1;32muart:~$ [m[8D[J[00:04:14.391,133] [0m<inf> fw_update: Received block 42/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:15.414,048] [0m<inf> fw_update: Received block 43/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:16.430,298] [0m<inf> fw_update: Received block 44/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:17.448,183] [0m<inf> fw_update: Received block 45/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:18.465,686] [0m<inf> fw_update: Received block 46/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:19.483,559] [0m<inf> fw_update: Received block 47/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:20.500,842] [0m<inf> fw_update: Received block 48/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:21.522,111] [0m<inf> fw_update: Received block 49/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:22.543,039] [0m<inf> fw_update: Received block 50/897[0m
+[1;32muart:~$ [m[8D[J[00:04:23.504,831] [0m<inf> fw_update: Received block 51/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:24.527,720] [0m<inf> fw_update: Received block 52/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:25.544,313] [0m<inf> fw_update: Received block 53/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:26.562,572] [0m<inf> fw_update: Received block 54/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:27.580,405] [0m<inf> fw_update: Received block 55/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:28.597,971] [0m<inf> fw_update: Received block 56/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:29.621,532] [0m<inf> fw_update: Received block 57/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:30.640,972] [0m<inf> fw_update: Received block 58/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:31.658,854] [0m<inf> fw_update: Received block 59/897[0m
+[1;32muart:~$ [m[8D[J[00:04:32.618,460] [0m<inf> fw_update: Received block 60/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:33.846,387] [0m<inf> fw_update: Received block 61/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:34.862,539] [0m<inf> fw_update: Received block 62/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:35.880,494] [0m<inf> fw_update: Received block 63/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:36.898,017] [0m<inf> fw_update: Received block 64/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:37.916,132] [0m<inf> fw_update: Received block 65/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:38.936,936] [0m<inf> fw_update: Received block 66/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:39.958,204] [0m<inf> fw_update: Received block 67/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:40.979,146] [0m<inf> fw_update: Received block 68/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:42.000,262] [0m<inf> fw_update: Received block 69/897[0m
+[1;32muart:~$ [m[8D[J[00:04:42.960,936] [0m<inf> fw_update: Received block 70/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:43.983,960] [0m<inf> fw_update: Received block 71/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:45.000,072] [0m<inf> fw_update: Received block 72/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:46.017,747] [0m<inf> fw_update: Received block 73/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:47.035,245] [0m<inf> fw_update: Received block 74/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:48.053,063] [0m<inf> fw_update: Received block 75/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:49.070,673] [0m<inf> fw_update: Received block 76/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:50.088,932] [0m<inf> fw_update: Received block 77/897[0m
+[1;32muart:~$ [m[8D[J[00:04:51.050,562] [0m<inf> fw_update: Received block 78/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:52.073,479] [0m<inf> fw_update: Received block 79/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:53.090,581] [0m<inf> fw_update: Received block 80/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:54.108,372] [0m<inf> fw_update: Received block 81/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:55.125,954] [0m<inf> fw_update: Received block 82/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:56.143,861] [0m<inf> fw_update: Received block 83/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:57.161,519] [0m<inf> fw_update: Received block 84/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:58.179,658] [0m<inf> fw_update: Received block 85/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:04:59.197,254] [0m<inf> fw_update: Received block 86/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:00.215,037] [0m<inf> fw_update: Received block 87/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:01.232,667] [0m<inf> fw_update: Received block 88/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:02.250,596] [0m<inf> fw_update: Received block 89/897[0m
+[1;32muart:~$ [m[8D[J[00:05:03.236,285] [0m<inf> fw_update: Received block 90/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:04.259,429] [0m<inf> fw_update: Received block 91/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:05.275,578] [0m<inf> fw_update: Received block 92/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:06.294,064] [0m<inf> fw_update: Received block 93/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:07.311,644] [0m<inf> fw_update: Received block 94/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:08.329,654] [0m<inf> fw_update: Received block 95/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:09.350,595] [0m<inf> fw_update: Received block 96/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:10.371,912] [0m<inf> fw_update: Received block 97/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:11.392,821] [0m<inf> fw_update: Received block 98/897[0m
+[1;32muart:~$ [m[8D[J[00:05:12.349,856] [0m<inf> fw_update: Received block 99/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:13.372,706] [0m<inf> fw_update: Received block 100/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:14.389,834] [0m<inf> fw_update: Received block 101/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:15.410,601] [0m<inf> fw_update: Received block 102/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:16.428,462] [0m<inf> fw_update: Received block 103/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:17.445,889] [0m<inf> fw_update: Received block 104/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:18.463,878] [0m<inf> fw_update: Received block 105/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:19.481,417] [0m<inf> fw_update: Received block 106/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:20.499,301] [0m<inf> fw_update: Received block 107/897[0m
+[1;32muart:~$ [m[8D[J[00:05:21.463,514] [0m<inf> fw_update: Received block 108/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:22.486,404] [0m<inf> fw_update: Received block 109/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:23.502,912] [0m<inf> fw_update: Received block 110/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:24.521,259] [0m<inf> fw_update: Received block 111/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:25.539,069] [0m<inf> fw_update: Received block 112/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:26.557,009] [0m<inf> fw_update: Received block 113/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:27.574,583] [0m<inf> fw_update: Received block 114/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:28.592,412] [0m<inf> fw_update: Received block 115/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:29.610,111] [0m<inf> fw_update: Received block 116/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:30.628,158] [0m<inf> fw_update: Received block 117/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:31.645,859] [0m<inf> fw_update: Received block 118/897[0m
+[1;32muart:~$ [m[8D[J[00:05:32.625,191] [0m<inf> fw_update: Received block 119/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:33.648,030] [0m<inf> fw_update: Received block 120/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:34.668,142] [0m<inf> fw_update: Received block 121/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:35.685,756] [0m<inf> fw_update: Received block 122/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:36.703,698] [0m<inf> fw_update: Received block 123/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:37.722,615] [0m<inf> fw_update: Received block 124/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:38.743,836] [0m<inf> fw_update: Received block 125/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:39.764,790] [0m<inf> fw_update: Received block 126/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:40.786,043] [0m<inf> fw_update: Received block 127/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:41.806,929] [0m<inf> fw_update: Received block 128/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:42.828,141] [0m<inf> fw_update: Received block 129/897[0m
+[1;32muart:~$ [m[8D[J[00:05:43.786,845] [0m<inf> fw_update: Received block 130/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:44.809,745] [0m<inf> fw_update: Received block 131/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:45.826,480] [0m<inf> fw_update: Received block 132/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:46.844,407] [0m<inf> fw_update: Received block 133/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:47.861,906] [0m<inf> fw_update: Received block 134/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:48.880,029] [0m<inf> fw_update: Received block 135/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:49.897,520] [0m<inf> fw_update: Received block 136/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:50.918,853] [0m<inf> fw_update: Received block 137/897[0m
+[1;32muart:~$ [m[8D[J[00:05:51.876,554] [0m<inf> fw_update: Received block 138/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:52.899,441] [0m<inf> fw_update: Received block 139/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:53.915,807] [0m<inf> fw_update: Received block 140/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:54.933,729] [0m<inf> fw_update: Received block 141/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:55.951,151] [0m<inf> fw_update: Received block 142/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:56.969,038] [0m<inf> fw_update: Received block 143/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:57.986,644] [0m<inf> fw_update: Received block 144/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:05:59.004,255] [0m<inf> fw_update: Received block 145/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:00.023,162] [0m<inf> fw_update: Received block 146/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:01.041,306] [0m<inf> fw_update: Received block 147/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:02.058,967] [0m<inf> fw_update: Received block 148/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:03.080,282] [0m<inf> fw_update: Received block 149/897[0m
+[1;32muart:~$ [m[8D[J[00:06:04.062,178] [0m<inf> fw_update: Received block 150/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:05.085,391] [0m<inf> fw_update: Received block 151/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:06.101,586] [0m<inf> fw_update: Received block 152/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:07.119,552] [0m<inf> fw_update: Received block 153/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:08.137,084] [0m<inf> fw_update: Received block 154/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:09.158,224] [0m<inf> fw_update: Received block 155/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:10.178,957] [0m<inf> fw_update: Received block 156/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:11.200,299] [0m<inf> fw_update: Received block 157/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:12.221,211] [0m<inf> fw_update: Received block 158/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:13.242,553] [0m<inf> fw_update: Received block 159/897[0m
+[1;32muart:~$ [m[8D[J[00:06:14.199,795] [0m<inf> fw_update: Received block 160/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:15.222,746] [0m<inf> fw_update: Received block 161/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:16.238,976] [0m<inf> fw_update: Received block 162/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:17.256,969] [0m<inf> fw_update: Received block 163/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:18.274,502] [0m<inf> fw_update: Received block 164/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:19.292,433] [0m<inf> fw_update: Received block 165/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:20.309,956] [0m<inf> fw_update: Received block 166/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:21.331,656] [0m<inf> fw_update: Received block 167/897[0m
+[1;32muart:~$ [m[8D[J[00:06:22.291,599] [0m<inf> fw_update: Received block 168/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:23.312,425] [0m<inf> fw_update: Received block 169/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:24.328,635] [0m<inf> fw_update: Received block 170/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:25.346,622] [0m<inf> fw_update: Received block 171/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:26.364,228] [0m<inf> fw_update: Received block 172/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:27.382,281] [0m<inf> fw_update: Received block 173/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:28.399,839] [0m<inf> fw_update: Received block 174/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:29.417,720] [0m<inf> fw_update: Received block 175/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:30.435,273] [0m<inf> fw_update: Received block 176/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:31.453,225] [0m<inf> fw_update: Received block 177/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:32.470,886] [0m<inf> fw_update: Received block 178/897[0m
+[1;32muart:~$ [m[8D[J[00:06:33.451,145] [0m<inf> fw_update: Received block 179/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:34.474,115] [0m<inf> fw_update: Received block 180/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:35.490,718] [0m<inf> fw_update: Received block 181/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:36.508,853] [0m<inf> fw_update: Received block 182/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:37.526,755] [0m<inf> fw_update: Received block 183/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:38.544,372] [0m<inf> fw_update: Received block 184/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:39.565,678] [0m<inf> fw_update: Received block 185/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:40.586,780] [0m<inf> fw_update: Received block 186/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:41.608,185] [0m<inf> fw_update: Received block 187/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:42.629,163] [0m<inf> fw_update: Received block 188/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:43.650,419] [0m<inf> fw_update: Received block 189/897[0m
+[1;32muart:~$ [m[8D[J[00:06:44.613,975] [0m<inf> fw_update: Received block 190/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:45.635,752] [0m<inf> fw_update: Received block 191/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:46.651,990] [0m<inf> fw_update: Received block 192/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:47.669,927] [0m<inf> fw_update: Received block 193/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:48.687,597] [0m<inf> fw_update: Received block 194/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:49.705,488] [0m<inf> fw_update: Received block 195/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:50.726,465] [0m<inf> fw_update: Received block 196/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:51.747,868] [0m<inf> fw_update: Received block 197/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:52.768,750] [0m<inf> fw_update: Received block 198/897[0m
+[1;32muart:~$ [m[8D[J[00:06:53.726,448] [0m<inf> fw_update: Received block 199/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:54.749,385] [0m<inf> fw_update: Received block 200/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:55.765,972] [0m<inf> fw_update: Received block 201/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:56.784,188] [0m<inf> fw_update: Received block 202/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:57.802,143] [0m<inf> fw_update: Received block 203/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:58.819,708] [0m<inf> fw_update: Received block 204/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:06:59.837,582] [0m<inf> fw_update: Received block 205/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:00.855,286] [0m<inf> fw_update: Received block 206/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:01.873,426] [0m<inf> fw_update: Received block 207/897[0m
+[1;32muart:~$ [m[8D[J[00:07:02.840,131] [0m<inf> fw_update: Received block 208/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:03.863,087] [0m<inf> fw_update: Received block 209/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:04.879,299] [0m<inf> fw_update: Received block 210/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:05.897,273] [0m<inf> fw_update: Received block 211/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:06.916,027] [0m<inf> fw_update: Received block 212/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:07.934,033] [0m<inf> fw_update: Received block 213/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:08.954,815] [0m<inf> fw_update: Received block 214/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:09.976,111] [0m<inf> fw_update: Received block 215/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:10.997,540] [0m<inf> fw_update: Received block 216/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:12.018,861] [0m<inf> fw_update: Received block 217/897[0m
+[1;32muart:~$ [m[8D[J[00:07:12.978,405] [0m<inf> fw_update: Received block 218/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:14.000,618] [0m<inf> fw_update: Received block 219/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:15.016,909] [0m<inf> fw_update: Received block 220/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:16.034,939] [0m<inf> fw_update: Received block 221/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:17.053,066] [0m<inf> fw_update: Received block 222/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:18.070,938] [0m<inf> fw_update: Received block 223/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:19.088,483] [0m<inf> fw_update: Received block 224/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:20.106,459] [0m<inf> fw_update: Received block 225/897[0m
+[1;32muart:~$ [m[8D[J[00:07:21.067,415] [0m<inf> fw_update: Received block 226/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:22.090,296] [0m<inf> fw_update: Received block 227/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:23.106,574] [0m<inf> fw_update: Received block 228/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:24.124,564] [0m<inf> fw_update: Received block 229/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:25.142,044] [0m<inf> fw_update: Received block 230/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:26.159,894] [0m<inf> fw_update: Received block 231/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:27.177,539] [0m<inf> fw_update: Received block 232/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:28.195,520] [0m<inf> fw_update: Received block 233/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:29.215,139] [0m<inf> fw_update: Received block 234/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:30.232,973] [0m<inf> fw_update: Received block 235/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:31.250,560] [0m<inf> fw_update: Received block 236/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:32.268,560] [0m<inf> fw_update: Received block 237/897[0m
+[1;32muart:~$ [m[8D[J[00:07:33.253,112] [0m<inf> fw_update: Received block 238/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:34.276,319] [0m<inf> fw_update: Received block 239/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:35.292,401] [0m<inf> fw_update: Received block 240/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:36.311,136] [0m<inf> fw_update: Received block 241/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:37.328,699] [0m<inf> fw_update: Received block 242/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:38.346,664] [0m<inf> fw_update: Received block 243/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:39.367,580] [0m<inf> fw_update: Received block 244/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:40.388,927] [0m<inf> fw_update: Received block 245/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:41.409,732] [0m<inf> fw_update: Received block 246/897[0m
+[1;32muart:~$ [m[8D[J[00:07:42.366,731] [0m<inf> fw_update: Received block 247/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:43.389,672] [0m<inf> fw_update: Received block 248/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:44.406,381] [0m<inf> fw_update: Received block 249/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:45.423,953] [0m<inf> fw_update: Received block 250/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:46.441,904] [0m<inf> fw_update: Received block 251/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:47.459,387] [0m<inf> fw_update: Received block 252/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:48.477,469] [0m<inf> fw_update: Received block 253/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:49.495,176] [0m<inf> fw_update: Received block 254/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:50.513,037] [0m<inf> fw_update: Received block 255/897[0m
+[1;32muart:~$ [m[8D[J[00:07:51.483,507] [0m<inf> fw_update: Received block 256/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:52.503,165] [0m<inf> fw_update: Received block 257/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:53.519,416] [0m<inf> fw_update: Received block 258/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:54.537,868] [0m<inf> fw_update: Received block 259/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:55.555,551] [0m<inf> fw_update: Received block 260/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:56.573,352] [0m<inf> fw_update: Received block 261/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:57.590,998] [0m<inf> fw_update: Received block 262/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:58.609,112] [0m<inf> fw_update: Received block 263/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:07:59.626,716] [0m<inf> fw_update: Received block 264/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:00.644,777] [0m<inf> fw_update: Received block 265/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:01.662,531] [0m<inf> fw_update: Received block 266/897[0m
+[1;32muart:~$ [m[8D[J[00:08:02.642,062] [0m<inf> fw_update: Received block 267/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:03.665,006] [0m<inf> fw_update: Received block 268/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:04.681,699] [0m<inf> fw_update: Received block 269/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:05.699,290] [0m<inf> fw_update: Received block 270/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:06.717,310] [0m<inf> fw_update: Received block 271/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:07.735,053] [0m<inf> fw_update: Received block 272/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:08.756,135] [0m<inf> fw_update: Received block 273/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:09.777,191] [0m<inf> fw_update: Received block 274/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:10.798,536] [0m<inf> fw_update: Received block 275/897[0m
+[1;32muart:~$ [m[8D[J[00:08:11.755,661] [0m<inf> fw_update: Received block 276/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:12.778,582] [0m<inf> fw_update: Received block 277/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:13.795,976] [0m<inf> fw_update: Received block 278/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:14.814,449] [0m<inf> fw_update: Received block 279/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:15.832,066] [0m<inf> fw_update: Received block 280/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:16.849,914] [0m<inf> fw_update: Received block 281/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:17.867,548] [0m<inf> fw_update: Received block 282/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:18.885,462] [0m<inf> fw_update: Received block 283/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:19.903,107] [0m<inf> fw_update: Received block 284/897[0m
+[1;32muart:~$ [m[8D[J[00:08:20.869,374] [0m<inf> fw_update: Received block 285/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:21.892,292] [0m<inf> fw_update: Received block 286/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:22.908,844] [0m<inf> fw_update: Received block 287/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:23.926,643] [0m<inf> fw_update: Received block 288/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:24.944,542] [0m<inf> fw_update: Received block 289/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:25.962,128] [0m<inf> fw_update: Received block 290/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:26.980,091] [0m<inf> fw_update: Received block 291/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:27.997,819] [0m<inf> fw_update: Received block 292/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:29.015,745] [0m<inf> fw_update: Received block 293/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:30.033,370] [0m<inf> fw_update: Received block 294/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:31.051,431] [0m<inf> fw_update: Received block 295/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:32.069,049] [0m<inf> fw_update: Received block 296/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:33.090,227] [0m<inf> fw_update: Received block 297/897[0m
+[1;32muart:~$ [m[8D[J[00:08:34.078,915] [0m<inf> fw_update: Received block 298/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:35.102,316] [0m<inf> fw_update: Received block 299/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:36.119,560] [0m<inf> fw_update: Received block 300/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:37.137,440] [0m<inf> fw_update: Received block 301/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:38.155,001] [0m<inf> fw_update: Received block 302/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:39.176,313] [0m<inf> fw_update: Received block 303/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:40.197,247] [0m<inf> fw_update: Received block 304/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:41.218,506] [0m<inf> fw_update: Received block 305/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:42.239,415] [0m<inf> fw_update: Received block 306/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:43.260,904] [0m<inf> fw_update: Received block 307/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:44.281,810] [0m<inf> fw_update: Received block 308/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:45.303,068] [0m<inf> fw_update: Received block 309/897[0m
+[1;32muart:~$ [m[8D[J[00:08:46.264,595] [0m<inf> fw_update: Received block 310/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:47.287,612] [0m<inf> fw_update: Received block 311/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:48.303,905] [0m<inf> fw_update: Received block 312/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:49.321,873] [0m<inf> fw_update: Received block 313/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:50.339,449] [0m<inf> fw_update: Received block 314/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:51.360,751] [0m<inf> fw_update: Received block 315/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:52.381,526] [0m<inf> fw_update: Received block 316/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:53.402,823] [0m<inf> fw_update: Received block 317/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:54.423,714] [0m<inf> fw_update: Received block 318/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:55.445,033] [0m<inf> fw_update: Received block 319/897[0m
+[1;32muart:~$ [m[8D[J[00:08:56.402,363] [0m<inf> fw_update: Received block 320/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:57.425,282] [0m<inf> fw_update: Received block 321/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:08:58.443,647] [0m<inf> fw_update: Received block 322/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:00.499,138] [0m<inf> fw_update: Received block 323/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:01.515,607] [0m<inf> fw_update: Received block 324/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:02.537,087] [0m<inf> fw_update: Received block 325/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:03.558,516] [0m<inf> fw_update: Received block 326/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:04.579,402] [0m<inf> fw_update: Received block 327/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:05.600,691] [0m<inf> fw_update: Received block 328/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:06.621,606] [0m<inf> fw_update: Received block 329/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:08.690,527] [0m<inf> fw_update: Received block 330/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:09.706,937] [0m<inf> fw_update: Received block 331/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:10.725,245] [0m<inf> fw_update: Received block 332/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:11.743,013] [0m<inf> fw_update: Received block 333/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:12.760,520] [0m<inf> fw_update: Received block 334/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:13.778,353] [0m<inf> fw_update: Received block 335/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:14.795,867] [0m<inf> fw_update: Received block 336/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:15.813,945] [0m<inf> fw_update: Received block 337/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:16.831,617] [0m<inf> fw_update: Received block 338/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:17.849,520] [0m<inf> fw_update: Received block 339/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:18.867,144] [0m<inf> fw_update: Received block 340/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:19.888,044] [0m<inf> fw_update: Received block 341/897[0m
+[1;32muart:~$ [m[8D[J[00:09:20.879,283] [0m<inf> fw_update: Received block 342/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:21.899,233] [0m<inf> fw_update: Received block 343/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:22.915,410] [0m<inf> fw_update: Received block 344/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:23.933,456] [0m<inf> fw_update: Received block 345/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:24.951,041] [0m<inf> fw_update: Received block 346/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:25.969,162] [0m<inf> fw_update: Received block 347/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:26.986,731] [0m<inf> fw_update: Received block 348/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:28.004,515] [0m<inf> fw_update: Received block 349/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:29.022,132] [0m<inf> fw_update: Received block 350/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:30.040,095] [0m<inf> fw_update: Received block 351/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:31.057,635] [0m<inf> fw_update: Received block 352/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:32.075,626] [0m<inf> fw_update: Received block 353/897[0m
+[1;32muart:~$ [m[8D[J[00:09:33.062,313] [0m<inf> fw_update: Received block 354/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:34.085,110] [0m<inf> fw_update: Received block 355/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:35.101,466] [0m<inf> fw_update: Received block 356/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:36.119,405] [0m<inf> fw_update: Received block 357/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:37.137,100] [0m<inf> fw_update: Received block 358/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:38.155,326] [0m<inf> fw_update: Received block 359/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:39.176,201] [0m<inf> fw_update: Received block 360/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:40.197,566] [0m<inf> fw_update: Received block 361/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:41.218,699] [0m<inf> fw_update: Received block 362/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:42.240,122] [0m<inf> fw_update: Received block 363/897[0m
+[1;32muart:~$ [m[8D[J[00:09:43.199,404] [0m<inf> fw_update: Received block 364/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:44.222,319] [0m<inf> fw_update: Received block 365/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:45.238,503] [0m<inf> fw_update: Received block 366/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:46.257,030] [0m<inf> fw_update: Received block 367/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:47.274,625] [0m<inf> fw_update: Received block 368/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:48.292,573] [0m<inf> fw_update: Received block 369/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:49.312,104] [0m<inf> fw_update: Received block 370/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:50.330,049] [0m<inf> fw_update: Received block 371/897[0m
+[1;32muart:~$ [m[8D[J[00:09:51.289,083] [0m<inf> fw_update: Received block 372/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:52.311,972] [0m<inf> fw_update: Received block 373/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:53.328,322] [0m<inf> fw_update: Received block 374/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:54.346,887] [0m<inf> fw_update: Received block 375/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:55.364,484] [0m<inf> fw_update: Received block 376/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:56.382,447] [0m<inf> fw_update: Received block 377/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:57.400,086] [0m<inf> fw_update: Received block 378/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:58.417,903] [0m<inf> fw_update: Received block 379/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:09:59.435,509] [0m<inf> fw_update: Received block 380/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:00.453,372] [0m<inf> fw_update: Received block 381/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:01.470,834] [0m<inf> fw_update: Received block 382/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:02.488,911] [0m<inf> fw_update: Received block 383/897[0m
+[1;32muart:~$ [m[8D[J[00:10:03.474,739] [0m<inf> fw_update: Received block 384/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:04.497,985] [0m<inf> fw_update: Received block 385/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:05.514,131] [0m<inf> fw_update: Received block 386/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:06.532,555] [0m<inf> fw_update: Received block 387/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:07.550,241] [0m<inf> fw_update: Received block 388/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:08.571,454] [0m<inf> fw_update: Received block 389/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:09.592,612] [0m<inf> fw_update: Received block 390/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:10.613,817] [0m<inf> fw_update: Received block 391/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:11.634,835] [0m<inf> fw_update: Received block 392/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:12.656,514] [0m<inf> fw_update: Received block 393/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:13.677,492] [0m<inf> fw_update: Received block 394/897[0m
+[1;32muart:~$ [m[8D[J[00:10:14.636,355] [0m<inf> fw_update: Received block 395/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:15.659,250] [0m<inf> fw_update: Received block 396/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:16.675,860] [0m<inf> fw_update: Received block 397/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:17.694,768] [0m<inf> fw_update: Received block 398/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:18.712,723] [0m<inf> fw_update: Received block 399/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:19.730,352] [0m<inf> fw_update: Received block 400/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:20.751,599] [0m<inf> fw_update: Received block 401/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:21.772,571] [0m<inf> fw_update: Received block 402/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:22.794,229] [0m<inf> fw_update: Received block 403/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:23.815,073] [0m<inf> fw_update: Received block 404/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:24.836,166] [0m<inf> fw_update: Received block 405/897[0m
+[1;32muart:~$ [m[8D[J[00:10:25.798,010] [0m<inf> fw_update: Received block 406/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:26.820,953] [0m<inf> fw_update: Received block 407/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:27.837,093] [0m<inf> fw_update: Received block 408/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:28.855,643] [0m<inf> fw_update: Received block 409/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:29.873,350] [0m<inf> fw_update: Received block 410/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:30.891,472] [0m<inf> fw_update: Received block 411/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:31.908,963] [0m<inf> fw_update: Received block 412/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:32.930,339] [0m<inf> fw_update: Received block 413/897[0m
+[1;32muart:~$ [m[8D[J[00:10:33.887,658] [0m<inf> fw_update: Received block 414/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:34.910,619] [0m<inf> fw_update: Received block 415/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:35.927,400] [0m<inf> fw_update: Received block 416/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:36.945,206] [0m<inf> fw_update: Received block 417/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:37.962,944] [0m<inf> fw_update: Received block 418/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:38.984,226] [0m<inf> fw_update: Received block 419/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:40.005,053] [0m<inf> fw_update: Received block 420/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:41.026,211] [0m<inf> fw_update: Received block 421/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:42.047,191] [0m<inf> fw_update: Received block 422/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:43.068,506] [0m<inf> fw_update: Received block 423/897[0m
+[1;32muart:~$ [m[8D[J[00:10:44.025,306] [0m<inf> fw_update: Received block 424/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:45.048,282] [0m<inf> fw_update: Received block 425/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:46.065,759] [0m<inf> fw_update: Received block 426/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:47.084,181] [0m<inf> fw_update: Received block 427/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:48.101,745] [0m<inf> fw_update: Received block 428/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:49.119,687] [0m<inf> fw_update: Received block 429/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:50.137,268] [0m<inf> fw_update: Received block 430/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:51.158,532] [0m<inf> fw_update: Received block 431/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:52.179,421] [0m<inf> fw_update: Received block 432/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:53.200,443] [0m<inf> fw_update: Received block 433/897[0m
+[1;32muart:~$ [m[8D[J[00:10:54.163,051] [0m<inf> fw_update: Received block 434/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:55.186,019] [0m<inf> fw_update: Received block 435/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:56.202,271] [0m<inf> fw_update: Received block 436/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:57.220,222] [0m<inf> fw_update: Received block 437/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:58.237,795] [0m<inf> fw_update: Received block 438/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:10:59.255,636] [0m<inf> fw_update: Received block 439/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:00.273,107] [0m<inf> fw_update: Received block 440/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:01.291,019] [0m<inf> fw_update: Received block 441/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:02.308,744] [0m<inf> fw_update: Received block 442/897[0m
+[1;32muart:~$ [m[8D[J[00:11:03.276,779] [0m<inf> fw_update: Received block 443/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:04.299,532] [0m<inf> fw_update: Received block 444/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:05.316,052] [0m<inf> fw_update: Received block 445/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:06.334,231] [0m<inf> fw_update: Received block 446/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:07.352,054] [0m<inf> fw_update: Received block 447/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:08.369,609] [0m<inf> fw_update: Received block 448/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:09.390,857] [0m<inf> fw_update: Received block 449/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:10.411,835] [0m<inf> fw_update: Received block 450/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:11.433,281] [0m<inf> fw_update: Received block 451/897[0m
+[1;32muart:~$ [m[8D[J[00:11:12.390,333] [0m<inf> fw_update: Received block 452/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:13.413,234] [0m<inf> fw_update: Received block 453/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:14.431,754] [0m<inf> fw_update: Received block 454/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:15.449,597] [0m<inf> fw_update: Received block 455/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:16.467,122] [0m<inf> fw_update: Received block 456/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:17.485,091] [0m<inf> fw_update: Received block 457/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:18.502,719] [0m<inf> fw_update: Received block 458/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:19.520,540] [0m<inf> fw_update: Received block 459/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:20.538,185] [0m<inf> fw_update: Received block 460/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:21.559,597] [0m<inf> fw_update: Received block 461/897[0m
+[1;32muart:~$ [m[8D[J[00:11:22.527,842] [0m<inf> fw_update: Received block 462/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:23.550,819] [0m<inf> fw_update: Received block 463/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:24.567,118] [0m<inf> fw_update: Received block 464/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:25.585,291] [0m<inf> fw_update: Received block 465/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:26.602,975] [0m<inf> fw_update: Received block 466/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:27.620,934] [0m<inf> fw_update: Received block 467/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:28.638,446] [0m<inf> fw_update: Received block 468/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:29.656,284] [0m<inf> fw_update: Received block 469/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:30.673,913] [0m<inf> fw_update: Received block 470/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:31.691,849] [0m<inf> fw_update: Received block 471/897[0m
+[1;32muart:~$ [m[8D[J[00:11:32.665,578] [0m<inf> fw_update: Received block 472/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:33.688,556] [0m<inf> fw_update: Received block 473/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:34.704,811] [0m<inf> fw_update: Received block 474/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:35.722,715] [0m<inf> fw_update: Received block 475/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:36.740,272] [0m<inf> fw_update: Received block 476/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:37.758,414] [0m<inf> fw_update: Received block 477/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:38.779,258] [0m<inf> fw_update: Received block 478/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:39.800,371] [0m<inf> fw_update: Received block 479/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:40.821,514] [0m<inf> fw_update: Received block 480/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:41.842,899] [0m<inf> fw_update: Received block 481/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:42.863,932] [0m<inf> fw_update: Received block 482/897[0m
+[1;32muart:~$ [m[8D[J[00:11:43.827,248] [0m<inf> fw_update: Received block 483/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:44.850,268] [0m<inf> fw_update: Received block 484/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:45.866,947] [0m<inf> fw_update: Received block 485/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:46.885,172] [0m<inf> fw_update: Received block 486/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:47.902,891] [0m<inf> fw_update: Received block 487/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:48.920,455] [0m<inf> fw_update: Received block 488/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:49.938,534] [0m<inf> fw_update: Received block 489/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:50.959,427] [0m<inf> fw_update: Received block 490/897[0m
+[1;32muart:~$ [m[8D[J[00:11:51.916,926] [0m<inf> fw_update: Received block 491/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:52.939,882] [0m<inf> fw_update: Received block 492/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:53.956,400] [0m<inf> fw_update: Received block 493/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:54.974,585] [0m<inf> fw_update: Received block 494/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:55.992,386] [0m<inf> fw_update: Received block 495/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:57.009,809] [0m<inf> fw_update: Received block 496/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:58.027,606] [0m<inf> fw_update: Received block 497/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:11:59.045,295] [0m<inf> fw_update: Received block 498/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:00.063,105] [0m<inf> fw_update: Received block 499/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:01.080,696] [0m<inf> fw_update: Received block 500/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:02.098,463] [0m<inf> fw_update: Received block 501/897[0m
+[1;32muart:~$ [m[8D[J[00:12:03.079,293] [0m<inf> fw_update: Received block 502/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:04.101,763] [0m<inf> fw_update: Received block 503/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:05.117,821] [0m<inf> fw_update: Received block 504/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:06.135,830] [0m<inf> fw_update: Received block 505/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:07.153,392] [0m<inf> fw_update: Received block 506/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:08.171,492] [0m<inf> fw_update: Received block 507/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:09.192,265] [0m<inf> fw_update: Received block 508/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:10.214,783] [0m<inf> fw_update: Received block 509/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:11.236,154] [0m<inf> fw_update: Received block 510/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:12.257,321] [0m<inf> fw_update: Received block 511/897[0m
+[1;32muart:~$ [m[8D[J[00:12:13.216,238] [0m<inf> fw_update: Received block 512/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:14.239,267] [0m<inf> fw_update: Received block 513/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:15.255,549] [0m<inf> fw_update: Received block 514/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:16.273,548] [0m<inf> fw_update: Received block 515/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:17.290,997] [0m<inf> fw_update: Received block 516/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:18.308,912] [0m<inf> fw_update: Received block 517/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:19.326,496] [0m<inf> fw_update: Received block 518/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:20.344,282] [0m<inf> fw_update: Received block 519/897[0m
+[1;32muart:~$ [m[8D[J[00:12:21.305,919] [0m<inf> fw_update: Received block 520/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:22.328,880] [0m<inf> fw_update: Received block 521/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:23.344,996] [0m<inf> fw_update: Received block 522/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:24.363,528] [0m<inf> fw_update: Received block 523/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:25.381,041] [0m<inf> fw_update: Received block 524/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:26.399,410] [0m<inf> fw_update: Received block 525/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:27.417,023] [0m<inf> fw_update: Received block 526/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:28.434,983] [0m<inf> fw_update: Received block 527/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:29.452,557] [0m<inf> fw_update: Received block 528/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:30.470,501] [0m<inf> fw_update: Received block 529/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:31.488,180] [0m<inf> fw_update: Received block 530/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:32.505,963] [0m<inf> fw_update: Received block 531/897[0m
+[1;32muart:~$ [m[8D[J[00:12:33.491,671] [0m<inf> fw_update: Received block 532/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:34.514,999] [0m<inf> fw_update: Received block 533/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:35.531,292] [0m<inf> fw_update: Received block 534/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:36.549,814] [0m<inf> fw_update: Received block 535/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:38.614,008] [0m<inf> fw_update: Received block 536/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:39.634,139] [0m<inf> fw_update: Received block 537/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:40.656,110] [0m<inf> fw_update: Received block 538/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:41.676,989] [0m<inf> fw_update: Received block 539/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:42.698,231] [0m<inf> fw_update: Received block 540/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:43.719,084] [0m<inf> fw_update: Received block 541/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:44.740,292] [0m<inf> fw_update: Received block 542/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:45.757,844] [0m<inf> fw_update: Received block 543/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:46.775,734] [0m<inf> fw_update: Received block 544/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:47.793,154] [0m<inf> fw_update: Received block 545/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:48.810,978] [0m<inf> fw_update: Received block 546/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:49.828,480] [0m<inf> fw_update: Received block 547/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:50.846,334] [0m<inf> fw_update: Received block 548/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:51.864,662] [0m<inf> fw_update: Received block 549/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:52.882,820] [0m<inf> fw_update: Received block 550/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:53.903,825] [0m<inf> fw_update: Received block 551/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:54.925,363] [0m<inf> fw_update: Received block 552/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:55.946,380] [0m<inf> fw_update: Received block 553/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:56.967,756] [0m<inf> fw_update: Received block 554/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:57.988,705] [0m<inf> fw_update: Received block 555/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:12:59.009,878] [0m<inf> fw_update: Received block 556/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:00.030,746] [0m<inf> fw_update: Received block 557/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:01.052,169] [0m<inf> fw_update: Received block 558/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:02.073,113] [0m<inf> fw_update: Received block 559/897[0m
+[1;32muart:~$ [m[8D[J[00:13:03.085,760] [0m<inf> fw_update: Received block 560/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:04.108,784] [0m<inf> fw_update: Received block 561/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:05.125,443] [0m<inf> fw_update: Received block 562/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:06.143,007] [0m<inf> fw_update: Received block 563/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:07.162,098] [0m<inf> fw_update: Received block 564/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:08.179,635] [0m<inf> fw_update: Received block 565/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:09.201,036] [0m<inf> fw_update: Received block 566/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:10.221,966] [0m<inf> fw_update: Received block 567/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:11.243,161] [0m<inf> fw_update: Received block 568/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:12.264,151] [0m<inf> fw_update: Received block 569/897[0m
+[1;32muart:~$ [m[8D[J[00:13:13.222,929] [0m<inf> fw_update: Received block 570/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:14.245,904] [0m<inf> fw_update: Received block 571/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:15.262,399] [0m<inf> fw_update: Received block 572/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:16.279,967] [0m<inf> fw_update: Received block 573/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:17.297,886] [0m<inf> fw_update: Received block 574/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:18.315,415] [0m<inf> fw_update: Received block 575/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:19.333,365] [0m<inf> fw_update: Received block 576/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:20.350,948] [0m<inf> fw_update: Received block 577/897[0m
+[1;32muart:~$ [m[8D[J[00:13:21.312,613] [0m<inf> fw_update: Received block 578/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:22.335,552] [0m<inf> fw_update: Received block 579/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:23.351,977] [0m<inf> fw_update: Received block 580/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:24.370,244] [0m<inf> fw_update: Received block 581/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:25.388,134] [0m<inf> fw_update: Received block 582/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:26.405,801] [0m<inf> fw_update: Received block 583/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:27.423,695] [0m<inf> fw_update: Received block 584/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:28.441,497] [0m<inf> fw_update: Received block 585/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:29.459,352] [0m<inf> fw_update: Received block 586/897[0m
+[1;32muart:~$ [m[8D[J[1;32muart:~$ [m[8D[J[00:13:30.477,025] [0m<inf> fw_update: Received block 587/897[0m
